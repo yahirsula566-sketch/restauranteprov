@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA | Alta Gastronomía & Experiencia</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">AURA<span>.</span></a>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Inicio</a></li>
+          <li><a href="#about" class="nav-link">Nosotros</a></li>
+          <li><a href="#menu" class="nav-link">Menú</a></li>
+          <li><a href="#gallery" class="nav-link">Galería</a></li>
+          <li><a href="#reviews" class="nav-link">Opiniones</a></li>
+          <li><a href="#location" class="nav-link">Ubicación</a></li>
+          <li><a href="#contact" class="nav-link">Contacto</a></li>
+        </ul>
+        <button class="nav-close" id="nav-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Reservar</a>
+        <button class="nav-toggle" id="nav-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 1. INICIO / HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container fade-in">
+      <span class="hero-subtitle">Experiencia Culinaria Exclusiva</span>
+      <h1 class="hero-title">Sabor, Elegancia y Pasión</h1>
+      <p class="hero-description">Una propuesta de alta cocina donde la tradición mediterránea se fusiona con técnicas de vanguardia en un entorno inolvidable.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary"><i class="fa-solid fa-utensils"></i> Ver Menú</a>
+        <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-calendar-check"></i> Reservar Mesa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SOBRE NOSOTROS -->
+  <section class="about section container" id="about">
+    <div class="about-grid">
+      <div class="about-images scroll-reveal-left">
+        <div class="img-wrapper main-img">
+          <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=800&auto=format&fit=crop" alt="Ambiente de Aura">
+        </div>
+        <div class="img-wrapper secondary-img">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=600&auto=format&fit=crop" alt="Chef emplatando">
+        </div>
+        <div class="about-badge">
+          <span class="badge-number">15+</span>
+          <span class="badge-text">Años de Excelencia</span>
+        </div>
+      </div>
+      <div class="about-data scroll-reveal-right">
+        <span class="section-subtitle">Nuestra Historia</span>
+        <h2 class="section-title">Pasión por la Gastronomía de Autor</h2>
+        <p class="about-text">Nacido en 2011, **AURA** surge de la visión de crear un espacio donde la cocina sea un arte sensorial. Seleccionamos cuidadosamente insumos locales frescos y cortes de origen certificado para ofrecer platos con carácter e identidad.</p>
+        <div class="about-features">
+          <div class="feature-item">
+            <i class="fa-solid fa-seedling"></i>
+            <div>
+              <h4>Ingredientes Orgánicos</h4>
+              <p>Productos de huertos locales seleccionados a diario.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-award"></i>
+            <div>
+              <h4>Master Chefs</h4>
+              <p>Equipo liderado por chefs galardonados internacionalmente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. MENÚ COMPLETO -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header text-center scroll-reveal">
+        <span class="section-subtitle">Carta Gastronómica</span>
+        <h2 class="section-title">Descubre Nuestros Sabores</h2>
+      </div>
+
+      <!-- Pestañas de Menú principal -->
+      <div class="menu-tabs scroll-reveal">
+        <button class="tab-btn active" data-target="#entradas">Entradas</button>
+        <button class="tab-btn" data-target="#principales">Platos Principales</button>
+        <button class="tab-btn" data-target="#bebidas">Bebidas</button>
+        <button class="tab-btn" data-target="#postres">Postres</button>
+      </div>
+
+      <!-- CONTENIDO MENÚ -->
+      <div class="menu-wrapper">
+        
+        <!-- ENTRADAS (8 Platos) -->
+        <div class="menu-category active" id="entradas">
+          <div class="menu-grid" id="grid-entradas"></div>
+        </div>
+
+        <!-- PRINCIPALES (Con Subcategorías) -->
+        <div class="menu-category" id="principales">
+          <div class="sub-tabs">
+            <button class="subtab-btn active" data-sub="carnes">Carnes</button>
+            <button class="subtab-btn" data-sub="hamburguesas">Hamburguesas</button>
+            <button class="subtab-btn" data-sub="pastas">Pastas</button>
+            <button class="subtab-btn" data-sub="pollo">Pollo</button>
+            <button class="subtab-btn" data-sub="tipica">Comida Típica</button>
+            <button class="subtab-btn" data-sub="pizzas">Pizzas</button>
+            <button class="subtab-btn" data-sub="mariscos">Mariscos</button>
+          </div>
+          <div class="menu-grid" id="grid-principales"></div>
+        </div>
+
+        <!-- BEBIDAS -->
+        <div class="menu-category" id="bebidas">
+          <div class="sub-tabs">
+            <button class="subtab-btn active" data-sub="refrescos">Refrescos</button>
+            <button class="subtab-btn" data-sub="jugos">Jugos Naturales</button>
+            <button class="subtab-btn" data-sub="cafes">Cafés</button>
+            <button class="subtab-btn" data-sub="cocteles">Cócteles Sin Alcohol</button>
+          </div>
+          <div class="menu-grid" id="grid-bebidas"></div>
+        </div>
+
+        <!-- POSTRES (6 Platos) -->
+        <div class="menu-category" id="postres">
+          <div class="menu-grid" id="grid-postres"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GALERÍA -->
+  <section class="gallery section container" id="gallery">
+    <div class="section-header text-center scroll-reveal">
+      <span class="section-subtitle">Visualiza la Experiencia</span>
+      <h2 class="section-title">Galería de Fotos</h2>
+    </div>
+    <div class="gallery-grid scroll-reveal">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop" alt="Corte de Carne">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop" alt="Interior Restaurante">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format&fit=crop" alt="Plato Gourment">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=800&auto=format&fit=crop" alt="Postre Signature">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=800&auto=format&fit=crop" alt="Copa de Vino">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=800&auto=format&fit=crop" alt="Mesa servida">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. OPINIONES DE CLIENTES -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-header text-center scroll-reveal">
+        <span class="section-subtitle">Testimonios</span>
+        <h2 class="section-title">Lo que dicen nuestros comensales</h2>
+      </div>
+      <div class="reviews-grid scroll-reveal">
+        <div class="review-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"La atención es imponente y la calidad del Ribeye madurado superó todas mis expectativas. Un lugar imprescindible."</p>
+          <div class="review-author">
+            <h4>Carlos Mendoza</h4>
+            <span>Crítico Gastronómico</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"El maridaje y los cócteles de autor hacen de AURA el mejor restaurante de la ciudad para cenas románticas."</p>
+          <div class="review-author">
+            <h4>Valeria Gómez</h4>
+            <span>Comensal Frecuente</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Celebré mi aniversario aquí. La pulcritud del local, los sabores y el servicio personalizado te hacen sentir único."</p>
+          <div class="review-author">
+            <h4>Roberto Silva</h4>
+            <span>Cliente Registrado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. UBICACIÓN -->
+  <section class="location section container" id="location">
+    <div class="location-grid">
+      <div class="location-info scroll-reveal-left">
+        <span class="section-subtitle">Visítanos</span>
+        <h2 class="section-title">Dónde Encontrarnos</h2>
+        <ul class="info-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Dirección:</strong>
+              <p>Av. Principal Gastronómica #450, Zona Rosa</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <strong>Horarios de Atención:</strong>
+              <p>Mar - Vie: 13:00 - 23:00 hrs</p>
+              <p>Sáb - Dom: 12:00 - 00:00 hrs</p>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong>Teléfono & Reservas:</strong>
+              <p>+52 (55) 8765-4321</p>
+            </div>
+          </li>
+        </ul>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-tripadvisor"></i></a>
+        </div>
+      </div>
+      <div class="location-map scroll-reveal-right">
+        <!-- Google Map embed estandarizado -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.611111!2d-99.168!3d19.427!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTkuNDI3LCAtOTkuMTY4!5e0!3m2!1ses!2smx!4v1600000000000!5m2!1ses!2smx" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACTO & RESERVAS -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-box scroll-reveal">
+        <div class="contact-form-wrapper">
+          <span class="section-subtitle">Reservas & Contacto</span>
+          <h2 class="section-title">Asegura tu Mesa</h2>
+          <form id="booking-form" class="contact-form">
+            <div class="input-group">
+              <input type="text" id="name" placeholder="Nombre completo" required>
+            </div>
+            <div class="form-row">
+              <div class="input-group">
+                <input type="email" id="email" placeholder="Correo electrónico" required>
+              </div>
+              <div class="input-group">
+                <input type="tel" id="phone" placeholder="Teléfono" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="input-group">
+                <input type="date" id="date" required>
+              </div>
+              <div class="input-group">
+                <input type="time" id="time" required>
+              </div>
+              <div class="input-group">
+                <select id="guests" required>
+                  <option value="" disabled selected>Comensales</option>
+                  <option value="1">1 Persona</option>
+                  <option value="2">2 Personas</option>
+                  <option value="4">4 Personas</option>
+                  <option value="6">6+ Personas</option>
+                </select>
+              </div>
+            </div>
+            <div class="input-group">
+              <textarea id="message" rows="4" placeholder="Solicitud especial o alergias..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Confirmar Reserva</button>
+          </form>
+        </div>
+        <div class="contact-direct">
+          <h3>¿Prefieres atencion inmediata?</h3>
+          <p>Escríbenos directamente a nuestro WhatsApp oficial para atención prioritaria.</p>
+          <a href="https://wa.me/5215587654321?text=Hola,%20quisiera%20consultar%20disponibilidad%20de%20mesa" target="_blank" class="btn btn-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> Chat directo en WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#home" class="logo">AURA<span>.</span></a>
+        <p>Alta gastronomía y momentos memorables.</p>
+      </div>
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 AURA Restaurant. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
